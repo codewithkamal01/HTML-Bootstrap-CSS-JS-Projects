@@ -1,0 +1,148 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* Global Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: #fff;
+  min-height: 100vh;
+}
+
+.container {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+/* Main Card */
+.generator-card {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  color: #222;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+.generator-card h2 {
+  font-weight: 700;
+  color: #243b55;
+}
+
+/* Password Input */
+#password {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  background: #ffffff;
+  color: #222222;
+  border-color: #ced4da;
+}
+
+.generator-card .text-muted {
+  color: #6c757d !important;
+}
+
+.generator-card .form-label,
+.generator-card .form-check-label {
+  color: #222222;
+}
+
+/* Range Slider */
+.form-range {
+  cursor: pointer;
+}
+
+/* Checkbox */
+.form-check-input {
+  cursor: pointer;
+  background-color: #ffffff;
+  border-color: #adb5bd;
+}
+
+.form-check-input:checked {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.form-check-label {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Generate Button */
+#generateBtn {
+  padding: 12px;
+  font-weight: 600;
+  border-radius: 8px;
+  background: #5b5ce2;
+  border: none;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+#generateBtn:hover {
+  background: #4243c5;
+  transform: translateY(-2px);
+}
+
+/* Copy Button */
+#copyBtn {
+  font-weight: 500;
+  background: #ffffff;
+  color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+#copyBtn:hover,
+#copyBtn:focus {
+  background: #0d6efd;
+  color: #ffffff;
+  border-color: #0d6efd;
+}
+
+/* Strength Bar */
+.progress {
+  height: 9px;
+  border-radius: 20px;
+  background: #e9ecef;
+}
+
+.progress-bar {
+  transition: width 0.3s ease;
+}
+
+/* Message */
+#message {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .container {
+    padding: 12px;
+  }
+
+  .generator-card {
+    padding: 22px;
+  }
+
+  .generator-card h2 {
+    font-size: 20px;
+    white-space: nowrap;
+  }
+
+  .generator-card p.text-muted {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}

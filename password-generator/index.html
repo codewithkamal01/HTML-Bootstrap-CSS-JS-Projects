@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div
+      class="container min-vh-100 d-flex justify-content-center align-items-center"
+    >
+      <div class="generator-card">
+        <h2 class="text-center mb-2">Password Generator 🔐</h2>
+
+        <p class="text-center text-muted mb-4">
+          Create a strong and secure password
+        </p>
+
+        <!-- Password Output -->
+        <div class="input-group mb-3">
+          <input
+            type="text"
+            id="password"
+            class="form-control"
+            placeholder="Your password"
+            readonly
+          />
+
+          <button class="btn btn-outline-primary" id="copyBtn" type="button">
+            Copy
+          </button>
+        </div>
+
+        <!-- Password Length -->
+        <div class="mb-3">
+          <label for="length" class="form-label">
+            Password Length:
+            <span id="lengthValue">12</span>
+          </label>
+
+          <input
+            type="range"
+            class="form-range"
+            id="length"
+            min="4"
+            max="32"
+            value="12"
+          />
+        </div>
+
+        <!-- Character Options -->
+        <h6 class="mb-3">Include Characters:</h6>
+
+        <div class="form-check mb-2">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            id="uppercase"
+            checked
+          />
+          <label class="form-check-label" for="uppercase">
+            Uppercase Letters (A-Z)
+          </label>
+        </div>
+
+        <div class="form-check mb-2">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            id="lowercase"
+            checked
+          />
+          <label class="form-check-label" for="lowercase">
+            Lowercase Letters (a-z)
+          </label>
+        </div>
+
+        <div class="form-check mb-2">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            id="numbers"
+            checked
+          />
+          <label class="form-check-label" for="numbers"> Numbers (0-9) </label>
+        </div>
+
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" id="symbols" />
+          <label class="form-check-label" for="symbols">
+            Symbols (!@#$%)
+          </label>
+        </div>
+
+        <!-- Password Strength -->
+        <div class="mb-3">
+          <div class="d-flex justify-content-between">
+            <span>Password Strength:</span>
+            <span id="strength">Not Generated</span>
+          </div>
+
+          <div class="progress mt-2">
+            <div
+              class="progress-bar"
+              id="strengthBar"
+              role="progressbar"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+
+        <!-- Generate Button -->
+        <button class="btn btn-primary w-100" id="generateBtn">
+          Generate Password
+        </button>
+
+        <p id="message" class="text-center mt-3 mb-0"></p>
+      </div>
+    </div>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
