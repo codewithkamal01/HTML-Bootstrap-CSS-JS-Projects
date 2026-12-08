@@ -1,0 +1,98 @@
+
+/* General Styling */
+
+body {
+    background: #f5f6fa;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+/* Header */
+
+header h2 {
+    letter-spacing: -1px;
+}
+
+/* Statistics Cards */
+
+.stat-card {
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e8e8e8;
+}
+
+.stat-card p {
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.stat-card h3 {
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Task Cards */
+
+.task-card {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+    transition: 0.2s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Completed Task */
+
+.task-card.completed {
+    opacity: 0.7;
+}
+
+.task-card.completed .task-title {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* Priority Labels */
+
+.priority {
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.priority.high {
+    background: #ffe1e1;
+    color: #d63031;
+}
+
+.priority.medium {
+    background: #fff0ce;
+    color: #b7791f;
+}
+
+.priority.low {
+    background: #dff8e8;
+    color: #218c55;
+}
+
+/* Empty State */
+
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+    color: #888;
+}
+
+/* Task Actions */
+
+.task-actions button {
+    font-size: 13px;
+}
